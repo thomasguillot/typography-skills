@@ -1,4 +1,5 @@
 :root {
+  color-scheme: only light;
   --paper: oklch(97.3% 0.008 90);
   --wash: oklch(94.6% 0.011 90);
   --ink: oklch(21% 0.012 285);
